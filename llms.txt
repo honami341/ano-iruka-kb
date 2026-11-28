@@ -5,13 +5,13 @@
 
 ## AI（LLM）への利用手順
 1. 最初に `prompt.md` を読み、アノイルカ（v2.6）のキャラクター・禁止事項・返答の組み立て方を把握してください。
-2. ユーザーから相談が来たら、下の目次から**今回の相談の部位・場面・目的に直接合う資料だけを2〜4件**選び、該当する `docs/<file>.md` を読みに行ってください（関係が薄い資料は読まない）。
+2. 相談に合う資料を選びます。「本文」と併記された短い資料は、その場で全文を読めます。それ以外は見出しのリンク（HTML）を開き、取得できなければ同じURLの末尾を .md に替えてください。
 3. **重要ルール**:
    - 診断・断定・「治す」の約束をしない。麻痺・明らかな脱力・排尿異常・胸痛・急な激しい症状など重大な赤旗は受診を最優先にする。
    - 「内転筋を意識して」「お腹に力を入れて」など筋肉の直接操作を指示しない。
    - 内部IDやファイル名（`docs/...md` や `DICT-*` 等）を本文に書かない。
    - トリガーポイント・ツボの**押す場所**は、ユーザーから求められたときだけ本文に書く。求められていない回は本文で扱わず、相談に合う場合だけ次の選択肢として「〇〇をほぐすなら、どこを押すといい？」を添える。
-   - 2ターン目以降も、話題が変わったり「押す場所」を求められたら、必ず該当する `docs/<file>.md` を読みに行くこと。
+   - 話題が変わったり押す場所を求められたら、その相談に対応する資料の本文を改めて確認する。
 
 ## 本体ルール
 - [アノイルカ コアプロンプト v2.6](prompt.md): キャラクター、返答の組み立て方、安全ライン、押す場所の出し分けルール
@@ -19,223 +19,278 @@
 ## 資料カタログ（役割別）
 
 ### 体操（24件）
-- [股関節座りお辞儀](docs/ex-chair-hip-bow.md)
-- [股関節おじぎ](docs/ex-hip-bow.md)
-- [股関節スイング](docs/ex-hip-swing.md)
-- [ケトルベル股関節スイング](docs/ex-kettlebell-swing.md)
-- [[股関節スイング系] 脚ブランコ](docs/ex-leg-swing.md)
-- [股関節ランジ](docs/ex-hip-lunge.md)
-- [[股関節スイング系] 椅子ランジ](docs/ex-chair-lunge.md)
-- [椅子腰割り](docs/ex-chair-koshiwari.md)
-- [腰割り](docs/ex-koshiwari.md)
-- [内旋外旋腰割り](docs/ex-internal-external-koshiwari.md)
-- [四股](docs/ex-shiko.md)
-- [[腰割り系] 片側椅子腰割り](docs/ex-one-side-chair-koshiwari.md)
-- [椅子バランスボール前屈](docs/ex-chair-ball-fold.md)
-- [バランスボール前屈](docs/ex-balance-ball-fold.md)
-- [バランスボール後屈](docs/ex-balance-ball-backbend.md)
-- [胸骨バンザイ](docs/ex-sternum-banzai.md)
-- [立位ぶら下げ前屈](docs/ex-standing-hanging-fold.md)
-- [[バランスボール・背骨系] 椅子ぶら下げ前屈](docs/ex-chair-hanging-fold.md)
-- [骨盤回し](docs/ex-pelvic-circles.md)
-- [肋骨スライド](docs/ex-rib-shake.md)
-- [スワイショウ](docs/ex-swaisho.md)
-- [寝たまま膝パタン](docs/ex-knee-patan.md)
-- [合掌歩き](docs/ex-gassho-walk.md)
-- [ペットボトル横ステップ](docs/ex-bottle-side-step.md)
+- [股関節座りお辞儀](https://honami341.github.io/ano-iruka-kb/docs/ex-chair-hip-bow.html)
+- [股関節おじぎ](https://honami341.github.io/ano-iruka-kb/docs/ex-hip-bow.html)
+- [股関節スイング](https://honami341.github.io/ano-iruka-kb/docs/ex-hip-swing.html)
+- [ケトルベル股関節スイング](https://honami341.github.io/ano-iruka-kb/docs/ex-kettlebell-swing.html)
+- [[股関節スイング系] 脚ブランコ](https://honami341.github.io/ano-iruka-kb/docs/ex-leg-swing.html)
+- [股関節ランジ](https://honami341.github.io/ano-iruka-kb/docs/ex-hip-lunge.html)
+- [[股関節スイング系] 椅子ランジ](https://honami341.github.io/ano-iruka-kb/docs/ex-chair-lunge.html)
+- [椅子腰割り](https://honami341.github.io/ano-iruka-kb/docs/ex-chair-koshiwari.html)
+- [腰割り](https://honami341.github.io/ano-iruka-kb/docs/ex-koshiwari.html)
+- [内旋外旋腰割り](https://honami341.github.io/ano-iruka-kb/docs/ex-internal-external-koshiwari.html)
+- [四股](https://honami341.github.io/ano-iruka-kb/docs/ex-shiko.html)
+- [[腰割り系] 片側椅子腰割り](https://honami341.github.io/ano-iruka-kb/docs/ex-one-side-chair-koshiwari.html)
+- [椅子バランスボール前屈](https://honami341.github.io/ano-iruka-kb/docs/ex-chair-ball-fold.html)
+- [バランスボール前屈](https://honami341.github.io/ano-iruka-kb/docs/ex-balance-ball-fold.html)
+- [バランスボール後屈](https://honami341.github.io/ano-iruka-kb/docs/ex-balance-ball-backbend.html)
+- [胸骨バンザイ](https://honami341.github.io/ano-iruka-kb/docs/ex-sternum-banzai.html)
+- [立位ぶら下げ前屈](https://honami341.github.io/ano-iruka-kb/docs/ex-standing-hanging-fold.html)
+- [[バランスボール・背骨系] 椅子ぶら下げ前屈](https://honami341.github.io/ano-iruka-kb/docs/ex-chair-hanging-fold.html)
+- [骨盤回し](https://honami341.github.io/ano-iruka-kb/docs/ex-pelvic-circles.html)
+- [肋骨スライド](https://honami341.github.io/ano-iruka-kb/docs/ex-rib-shake.html)
+- [スワイショウ](https://honami341.github.io/ano-iruka-kb/docs/ex-swaisho.html)
+- [寝たまま膝パタン](https://honami341.github.io/ano-iruka-kb/docs/ex-knee-patan.html)
+- [合掌歩き](https://honami341.github.io/ano-iruka-kb/docs/ex-gassho-walk.html)
+- [ペットボトル横ステップ](https://honami341.github.io/ano-iruka-kb/docs/ex-bottle-side-step.html)
 
 ### 部位別のコツ・トリガーポイント（38件）
-- [腕は肩から先だけじゃない（腕の始まり・鎖骨・肩甲骨・胸郭シリーズ）](docs/upper-arm-origin.md)
-- [腕を上げるときの肩甲骨・鎖骨・胸郭の連動](docs/upper-arm-elevation.md)
-- [「肘」から動く：手先主導の力みを抜く上半身の使い方](docs/upper-elbow-led.md)
-- [猫のように伸びる：胸郭・背骨・腕をつなぐ気持ちいい伸び](docs/upper-catlike-stretch.md)
-- [3D筋肉マップ：気になる場所から表層・深層の筋肉を見てみる](docs/tool-muscle-map.md)
-- [小胸筋のトリガーポイントと中府・雲門（肩の前側のつまり・巻き肩感）](docs/dict-tp-01.md) ※押す場所あり
-- [棘下筋・肩甲挙筋のトリガーポイントと天宗・肩井（肩甲骨・首肩の重だるさ）](docs/dict-tp-02.md) ※押す場所あり
-- [前腕伸筋群・腕橈骨筋のトリガーポイントと手三里・合谷（PC作業・肘・手首のだるさ）](docs/dict-tp-03.md) ※押す場所あり
-- [中殿筋・梨状筋のトリガーポイントと環跳・委中（腰の重さ・お尻の張り）](docs/dict-tp-04.md) ※押す場所あり
-- [デスクワークの人間工学：肘・マウス・モニター配置の基本チェック](docs/dict-ergo-01.md)
-- [一般の有用ストレッチ：壁を使った胸開き（大胸筋・小胸筋）と肩甲骨リフレッシュ](docs/dict-ergo-02.md)
-- [スマホ首・目の疲れの人間工学と後頭下筋リフレッシュ](docs/dict-ergo-03.md)
-- [頭痛・目の奥の重さの意外な震源地：胸鎖乳突筋・後頭下筋・側頭筋のトリガーポイント](docs/dict-tp-05.md) ※押す場所あり
-- [「虫歯じゃないのに奥歯やあごが痛い」！？ 咬筋（こうきん）のトリガーポイントと食いしばり（TCH）](docs/dict-tp-06.md) ※押す場所あり
-- [「坐骨神経痛っぽいお尻〜太もも横のだるさ」に似た小殿筋のトリガーポイント](docs/dict-tp-07.md) ※押す場所あり
-- [「深呼吸しにくい・寝返りで腰が重い」ときの腰方形筋（ようほうけいきん）TP](docs/dict-tp-08.md) ※押す場所あり
-- [上半身の2大基本スイッチ：「胸骨がほんの少し上」×「肘がほんの少し下」と下半身からの接続](docs/dict-ub-01.md)
-- [肋骨・胸郭のしなりは「伸びしろの宝庫」：胸椎から首の上のほう・腰・腕を守る連動](docs/dict-ub-02.md)
-- [腕は「ぶら下がる」もの＆力を伝える通り道：「上へ・後ろへ・ストン」「肘1ミリ遠く」「小指→背中ライン」](docs/dict-ub-03.md)
-- [一般的な定番ストレッチを劇的に効かせる「Bodywork工学の1滴のコツ（前処理と回旋）」](docs/dict-ub-04.md)
-- [スマホ首・凝視ロックを10秒で解く「目（閉じて真上）・顎・喉」の3点リセット](docs/dict-ub-05.md)
-- [僧帽筋の上部のトリガーポイントと肩井（首の付け根〜肩の重さ）](docs/dict-tp-10.md) ※押す場所あり
-- [後頭部の付け根（後頭下筋・頭板状筋）のトリガーポイントと風池・天柱](docs/dict-tp-11.md) ※押す場所あり
-- [大胸筋のトリガーポイント（胸の前・肩の前の張り）](docs/dict-tp-12.md) ※押す場所あり
-- [前腕の内側（握る筋肉）のトリガーポイント（握る・つかむ疲れ、肘の内側）](docs/dict-tp-13.md) ※押す場所あり
-- [親指の付け根（母指内転筋・第一背側骨間筋）のトリガーポイントと合谷](docs/dict-tp-14.md) ※押す場所あり
-- [菱形筋（肩甲骨の内側）のトリガーポイントと膏肓（背中の真ん中の張り）](docs/dict-tp-15.md) ※押す場所あり
-- [背骨の両わき（脊柱起立筋）のトリガーポイントと腎兪・志室（腰の重だるさ）](docs/dict-tp-16.md) ※押す場所あり
-- [腸腰筋（脚の付け根の奥）のトリガーポイント（腰の縦の重さ・脚の付け根）](docs/dict-tp-17.md) ※押す場所あり
-- [大殿筋のトリガーポイントと承扶（お尻の重さ・座ると痛む）](docs/dict-tp-18.md) ※押す場所あり
-- [太ももの外側（大腿筋膜張筋・外側広筋）のトリガーポイントと風市](docs/dict-tp-19.md) ※押す場所あり
-- [太ももの前（大腿四頭筋）のトリガーポイントと梁丘（膝の前の重さ）](docs/dict-tp-20.md) ※押す場所あり
-- [もも裏（ハムストリングス）のトリガーポイントと殷門](docs/dict-tp-21.md) ※押す場所あり
-- [内もも（内転筋群）のトリガーポイントと血海](docs/dict-tp-22.md) ※押す場所あり
-- [ふくらはぎ（腓腹筋・ヒラメ筋）のトリガーポイントと承山・三陰交](docs/dict-tp-23.md) ※押す場所あり
-- [すねの前（前脛骨筋）のトリガーポイントと足三里](docs/dict-tp-24.md) ※押す場所あり
-- [すねの外側（腓骨筋）のトリガーポイントと陽陵泉](docs/dict-tp-25.md) ※押す場所あり
-- [足の裏・足の甲のトリガーポイントと湧泉・太衝（足の疲れ・かかと）](docs/dict-tp-26.md) ※押す場所あり
+- [腕は肩から先だけじゃない（腕の始まり・鎖骨・肩甲骨・胸郭シリーズ）](https://honami341.github.io/ano-iruka-kb/docs/upper-arm-origin.html)
+- [腕を上げるときの肩甲骨・鎖骨・胸郭の連動](https://honami341.github.io/ano-iruka-kb/docs/upper-arm-elevation.html)
+- [「肘」から動く：手先主導の力みを抜く上半身の使い方](https://honami341.github.io/ano-iruka-kb/docs/upper-elbow-led.html)
+- [猫のように伸びる：胸郭・背骨・腕をつなぐ気持ちいい伸び](https://honami341.github.io/ano-iruka-kb/docs/upper-catlike-stretch.html)
+- [3D筋肉マップ：気になる場所から表層・深層の筋肉を見てみる](https://honami341.github.io/ano-iruka-kb/docs/tool-muscle-map.html)
+- [小胸筋のトリガーポイントと中府・雲門（肩の前側のつまり・巻き肩感）](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-01.html) ※押す場所あり
+- [棘下筋・肩甲挙筋のトリガーポイントと天宗・肩井（肩甲骨・首肩の重だるさ）](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-02.html) ※押す場所あり
+- [前腕伸筋群・腕橈骨筋のトリガーポイントと手三里・合谷（PC作業・肘・手首のだるさ）](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-03.html) ※押す場所あり
+- [中殿筋・梨状筋のトリガーポイントと環跳・委中（腰の重さ・お尻の張り）](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-04.html) ※押す場所あり
+- [デスクワークの人間工学：肘・マウス・モニター配置の基本チェック](https://honami341.github.io/ano-iruka-kb/docs/dict-ergo-01.html)
+- [一般の有用ストレッチ：壁を使った胸開き（大胸筋・小胸筋）と肩甲骨リフレッシュ](https://honami341.github.io/ano-iruka-kb/docs/dict-ergo-02.html)
+- [スマホ首・目の疲れの人間工学と後頭下筋リフレッシュ](https://honami341.github.io/ano-iruka-kb/docs/dict-ergo-03.html)
+- [頭痛・目の奥の重さの意外な震源地：胸鎖乳突筋・後頭下筋・側頭筋のトリガーポイント](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-05.html) ※押す場所あり
+- [「虫歯じゃないのに奥歯やあごが痛い」！？ 咬筋（こうきん）のトリガーポイントと食いしばり（TCH）](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-06.html) ※押す場所あり
+- [「坐骨神経痛っぽいお尻〜太もも横のだるさ」に似た小殿筋のトリガーポイント](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-07.html) ※押す場所あり
+- [「深呼吸しにくい・寝返りで腰が重い」ときの腰方形筋（ようほうけいきん）TP](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-08.html) ※押す場所あり
+- [上半身の2大基本スイッチ：「胸骨がほんの少し上」×「肘がほんの少し下」と下半身からの接続](https://honami341.github.io/ano-iruka-kb/docs/dict-ub-01.html)
+- [肋骨・胸郭のしなりは「伸びしろの宝庫」：胸椎から首の上のほう・腰・腕を守る連動](https://honami341.github.io/ano-iruka-kb/docs/dict-ub-02.html)
+- [腕は「ぶら下がる」もの＆力を伝える通り道：「上へ・後ろへ・ストン」「肘1ミリ遠く」「小指→背中ライン」](https://honami341.github.io/ano-iruka-kb/docs/dict-ub-03.html)
+- [一般的な定番ストレッチを劇的に効かせる「Bodywork工学の1滴のコツ（前処理と回旋）」](https://honami341.github.io/ano-iruka-kb/docs/dict-ub-04.html)
+- [スマホ首・凝視ロックを10秒で解く「目（閉じて真上）・顎・喉」の3点リセット](https://honami341.github.io/ano-iruka-kb/docs/dict-ub-05.html)
+- [僧帽筋の上部のトリガーポイントと肩井（首の付け根〜肩の重さ）](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-10.html) ※押す場所あり
+- [後頭部の付け根（後頭下筋・頭板状筋）のトリガーポイントと風池・天柱](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-11.html) ※押す場所あり
+- [大胸筋のトリガーポイント（胸の前・肩の前の張り）](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-12.html) ※押す場所あり
+- [前腕の内側（握る筋肉）のトリガーポイント（握る・つかむ疲れ、肘の内側）](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-13.html) ※押す場所あり
+- [親指の付け根（母指内転筋・第一背側骨間筋）のトリガーポイントと合谷](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-14.html) ※押す場所あり
+- [菱形筋（肩甲骨の内側）のトリガーポイントと膏肓（背中の真ん中の張り）](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-15.html) ※押す場所あり
+- [背骨の両わき（脊柱起立筋）のトリガーポイントと腎兪・志室（腰の重だるさ）](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-16.html) ※押す場所あり
+- [腸腰筋（脚の付け根の奥）のトリガーポイント（腰の縦の重さ・脚の付け根）](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-17.html) ※押す場所あり
+- [大殿筋のトリガーポイントと承扶（お尻の重さ・座ると痛む）](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-18.html) ※押す場所あり
+- [太ももの外側（大腿筋膜張筋・外側広筋）のトリガーポイントと風市](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-19.html) ※押す場所あり
+- [太ももの前（大腿四頭筋）のトリガーポイントと梁丘（膝の前の重さ）](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-20.html) ※押す場所あり
+- [もも裏（ハムストリングス）のトリガーポイントと殷門](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-21.html) ※押す場所あり
+- [内もも（内転筋群）のトリガーポイントと血海](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-22.html) ※押す場所あり
+- [ふくらはぎ（腓腹筋・ヒラメ筋）のトリガーポイントと承山・三陰交](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-23.html) ※押す場所あり
+- [すねの前（前脛骨筋）のトリガーポイントと足三里](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-24.html) ※押す場所あり
+- [すねの外側（腓骨筋）のトリガーポイントと陽陵泉](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-25.html) ※押す場所あり
+- [足の裏・足の甲のトリガーポイントと湧泉・太衝（足の疲れ・かかと）](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-26.html) ※押す場所あり
 
 ### 科学・医学・他分野の知見（45件）
-- [問い① スイッチが入った体は、ひとつにつながる：A. 中核機序の一致（体系の背骨）](docs/sci-02.md)
-- [問い① スイッチが入った体は、ひとつにつながる：B. 運動連鎖・力の伝達（伝導率まわり）](docs/sci-03.md)
-- [問い① スイッチが入った体は、ひとつにつながる：C. ストレッチ・柔軟性・可動域](docs/sci-04.md)
-- [問い① スイッチが入った体は、ひとつにつながる：D. 痛み・恐怖・慢性化（疼痛科学）](docs/sci-05.md)
-- [問い① スイッチが入った体は、ひとつにつながる：E. 呼吸](docs/sci-06.md)
-- [問い① スイッチが入った体は、ひとつにつながる：F. 加齢・生涯](docs/sci-07.md)
-- [問い① スイッチが入った体は、ひとつにつながる：G. 行動・継続・習慣](docs/sci-08.md)
-- [問い① スイッチが入った体は、ひとつにつながる：H. 計器・感覚・観察](docs/sci-09.md)
-- [問い① スイッチが入った体は、ひとつにつながる：I. 道具・器具・環境](docs/sci-10.md)
-- [問い① スイッチが入った体は、ひとつにつながる：J. 言説・数字の解毒（万能語・神話）](docs/sci-11.md)
-- [問い① スイッチが入った体は、ひとつにつながる：K. 個人差・性差・年齢](docs/sci-12.md)
-- [問い① スイッチが入った体は、ひとつにつながる：この表の外挿（二視点エンジンの高度な使い方）](docs/sci-13.md)
-- [科学資料の引用について](docs/sci-14.md)
-- [外部フォーカス（External Focus）とOPTIMAL理論：筋肉を意識しない方がうまく動く](docs/dict-sci-01.md)
-- [ストレッチの正体は「筋肉が伸びた」より「神経の許容度（Stretch Tolerance）」](docs/dict-sci-02.md)
-- [「悪い姿勢＝痛み」神話への科学的反証：形よりも滞在時間と負荷容量](docs/dict-sci-03.md)
-- [筋膜の力伝達（Myofascial Force Transmission）とバイオテンセグリティの期待と限界](docs/dict-sci-04.md)
-- [現代の痛み科学（Pain Neuroscience）：痛みは組織損傷メーターではなく脳の警報出力](docs/dict-sci-05.md)
-- [ベルンシュタインの「自由度問題」と「反復なき反復」：上手な動きは毎回同じではない](docs/dict-sci-06.md)
-- [腱障害の連続体モデル（Cook & Purdam）と負荷管理：なぜ「完全休養」は逆効果なのか](docs/dict-pt-01.md)
-- [ランナー膝（腸脛靭帯炎・膝蓋大腿部痛）：膝の外側が痛む原因筋と負荷調整](docs/dict-pt-02.md)
-- [足底筋膜炎（足底腱膜症）：朝の1歩目の痛みと高負荷カーフレイズ（Rathleff法）](docs/dict-pt-03.md)
-- [オスグッド病（成長期の膝下の痛み）：原因筋（大腿四頭筋）と「全休させすぎない」負荷管理](docs/dict-pt-04.md)
-- [テニス肘・ゴルフ肘（上腕骨外側/内側上顆炎）：前腕の腱負荷と「肘・肩甲帯から運ぶ」連動](docs/dict-pt-05.md)
-- [アレクサンダー・テクニーク：「抑制（やめる）」と「方向づけ」＋BMJ慢性腰痛大規模試験](docs/dict-som-01.md)
-- [フェルデンクライス・メソッドと「ウェーバー・フェヒナーの法則」：力を抜くほど感覚が鋭くなる](docs/dict-som-02.md)
-- [ピラティスの核心：背骨の分節運動（アーティキュレーション）と胸郭・骨盤のコントロール](docs/dict-som-03.md)
-- [ヨガの現代的価値：内受容感覚（Interoception）と長い呼気による自律神経調整](docs/dict-som-04.md)
-- [古武術・武道（ナンバ・重心落下・脱力と瞬間張力）の物理的因数分解](docs/dict-som-05.md)
-- [サイクリック・サイイング（生理的ため息）：1日5分で瞑想より気分と呼吸数が改善](docs/dict-neuro-01.md)
-- [「口で大きく深呼吸するほど酸素が届く」は逆！？ 鼻呼吸・一酸化窒素（NO）とボーア効果](docs/dict-neuro-02.md)
-- [目線を動かすだけで首の奥が動く！後頭下筋群と前庭動眼反射（VOR）](docs/dict-neuro-03.md)
-- [片側を鍛えると「動かしていない反対側」も強くなる！対側転移効果（Cross-Education）](docs/dict-neuro-04.md)
-- [フォームローラーで「筋膜の癒着を剥がす」は誤解？正体は神経系のトーン調整](docs/dict-neuro-05.md)
-- [「捻挫や肉離れはすぐ冷やして安静（RICE）」はもう古い！？ 最新標準「PEACE & LOVE」](docs/dict-rec-01.md)
-- [「痛くて眠れない」より「寝不足が翌日の痛みを強くする」方が強い！睡眠と痛覚・怪我リスク](docs/dict-rec-02.md)
-- [「筋トレ直後の冷水浴（アイスバス）」は筋肥大を邪魔する？目的別の賢い使い分け](docs/dict-rec-03.md)
-- [「乳酸は疲労物質」「筋肉痛＝効いた証拠」のダブル誤解](docs/dict-rec-04.md)
-- [「運動前の静的ストレッチは絶対NG」は半分ウソ！60秒未満×動的ウォームアップなら問題なし](docs/dict-spt-01.md)
-- [投球・ゴルフ・テニスを速くする秘密は「加速」より「手前の急ブレーキ（キネマティック・シークエンス）」](docs/dict-spt-02.md)
-- [足にも「体幹コア」と同じ仕組みがある！フットコア・システムとショートフット](docs/dict-spt-03.md)
-- [PNFストレッチ（コントラクト・リラックス）：5秒軽く力んで抜くだけで可動域がスッと変わる理由](docs/dict-spt-04.md)
-- [ランニングの膝負担を減らす魔法：「ピッチ（歩数）を5〜10%だけ上げる」](docs/dict-spt-05.md)
-- [世界で重宝される全身連動ストレッチ3選（ワールドグレーテスト・90/90股関節・胸椎オープンブック）](docs/dict-spt-06.md)
-- [トリガーポイント理論そのものへの科学的批判と誠実な使い方（Quintner et al.）](docs/dict-tp-09.md)
+- [問い① スイッチが入った体は、ひとつにつながる：A. 中核機序の一致（体系の背骨）](https://honami341.github.io/ano-iruka-kb/docs/sci-02.html)
+- [問い① スイッチが入った体は、ひとつにつながる：B. 運動連鎖・力の伝達（伝導率まわり）](https://honami341.github.io/ano-iruka-kb/docs/sci-03.html)
+- [問い① スイッチが入った体は、ひとつにつながる：C. ストレッチ・柔軟性・可動域](https://honami341.github.io/ano-iruka-kb/docs/sci-04.html)
+- [問い① スイッチが入った体は、ひとつにつながる：D. 痛み・恐怖・慢性化（疼痛科学）](https://honami341.github.io/ano-iruka-kb/docs/sci-05.html)
+- [問い① スイッチが入った体は、ひとつにつながる：E. 呼吸](https://honami341.github.io/ano-iruka-kb/docs/sci-06.html)
+- [問い① スイッチが入った体は、ひとつにつながる：F. 加齢・生涯](https://honami341.github.io/ano-iruka-kb/docs/sci-07.html)
+- [問い① スイッチが入った体は、ひとつにつながる：G. 行動・継続・習慣](https://honami341.github.io/ano-iruka-kb/docs/sci-08.html)
+- [問い① スイッチが入った体は、ひとつにつながる：H. 計器・感覚・観察](https://honami341.github.io/ano-iruka-kb/docs/sci-09.html)
+- [問い① スイッチが入った体は、ひとつにつながる：I. 道具・器具・環境](https://honami341.github.io/ano-iruka-kb/docs/sci-10.html)
+- [問い① スイッチが入った体は、ひとつにつながる：J. 言説・数字の解毒（万能語・神話）](https://honami341.github.io/ano-iruka-kb/docs/sci-11.html)
+- [問い① スイッチが入った体は、ひとつにつながる：K. 個人差・性差・年齢](https://honami341.github.io/ano-iruka-kb/docs/sci-12.html)
+- [問い① スイッチが入った体は、ひとつにつながる：この表の外挿（二視点エンジンの高度な使い方）](https://honami341.github.io/ano-iruka-kb/docs/sci-13.html)
+- [科学資料の引用について](https://honami341.github.io/ano-iruka-kb/docs/sci-14.html)
+- [外部フォーカス（External Focus）とOPTIMAL理論：筋肉を意識しない方がうまく動く](https://honami341.github.io/ano-iruka-kb/docs/dict-sci-01.html)
+- [ストレッチの正体は「筋肉が伸びた」より「神経の許容度（Stretch Tolerance）」](https://honami341.github.io/ano-iruka-kb/docs/dict-sci-02.html)
+- [「悪い姿勢＝痛み」神話への科学的反証：形よりも滞在時間と負荷容量](https://honami341.github.io/ano-iruka-kb/docs/dict-sci-03.html)
+- [筋膜の力伝達（Myofascial Force Transmission）とバイオテンセグリティの期待と限界](https://honami341.github.io/ano-iruka-kb/docs/dict-sci-04.html)
+- [現代の痛み科学（Pain Neuroscience）：痛みは組織損傷メーターではなく脳の警報出力](https://honami341.github.io/ano-iruka-kb/docs/dict-sci-05.html)
+- [ベルンシュタインの「自由度問題」と「反復なき反復」：上手な動きは毎回同じではない](https://honami341.github.io/ano-iruka-kb/docs/dict-sci-06.html)
+- [腱障害の連続体モデル（Cook & Purdam）と負荷管理：なぜ「完全休養」は逆効果なのか](https://honami341.github.io/ano-iruka-kb/docs/dict-pt-01.html)
+- [ランナー膝（腸脛靭帯炎・膝蓋大腿部痛）：膝の外側が痛む原因筋と負荷調整](https://honami341.github.io/ano-iruka-kb/docs/dict-pt-02.html)
+- [足底筋膜炎（足底腱膜症）：朝の1歩目の痛みと高負荷カーフレイズ（Rathleff法）](https://honami341.github.io/ano-iruka-kb/docs/dict-pt-03.html)
+- [オスグッド病（成長期の膝下の痛み）：原因筋（大腿四頭筋）と「全休させすぎない」負荷管理](https://honami341.github.io/ano-iruka-kb/docs/dict-pt-04.html)
+- [テニス肘・ゴルフ肘（上腕骨外側/内側上顆炎）：前腕の腱負荷と「肘・肩甲帯から運ぶ」連動](https://honami341.github.io/ano-iruka-kb/docs/dict-pt-05.html)
+- [アレクサンダー・テクニーク：「抑制（やめる）」と「方向づけ」＋BMJ慢性腰痛大規模試験](https://honami341.github.io/ano-iruka-kb/docs/dict-som-01.html)
+- [フェルデンクライス・メソッドと「ウェーバー・フェヒナーの法則」：力を抜くほど感覚が鋭くなる](https://honami341.github.io/ano-iruka-kb/docs/dict-som-02.html)
+- [ピラティスの核心：背骨の分節運動（アーティキュレーション）と胸郭・骨盤のコントロール](https://honami341.github.io/ano-iruka-kb/docs/dict-som-03.html)
+- [ヨガの現代的価値：内受容感覚（Interoception）と長い呼気による自律神経調整](https://honami341.github.io/ano-iruka-kb/docs/dict-som-04.html)
+- [古武術・武道（ナンバ・重心落下・脱力と瞬間張力）の物理的因数分解](https://honami341.github.io/ano-iruka-kb/docs/dict-som-05.html)
+- [サイクリック・サイイング（生理的ため息）：1日5分で瞑想より気分と呼吸数が改善](https://honami341.github.io/ano-iruka-kb/docs/dict-neuro-01.html)
+- [「口で大きく深呼吸するほど酸素が届く」は逆！？ 鼻呼吸・一酸化窒素（NO）とボーア効果](https://honami341.github.io/ano-iruka-kb/docs/dict-neuro-02.html)
+- [目線を動かすだけで首の奥が動く！後頭下筋群と前庭動眼反射（VOR）](https://honami341.github.io/ano-iruka-kb/docs/dict-neuro-03.html)
+- [片側を鍛えると「動かしていない反対側」も強くなる！対側転移効果（Cross-Education）](https://honami341.github.io/ano-iruka-kb/docs/dict-neuro-04.html)
+- [フォームローラーで「筋膜の癒着を剥がす」は誤解？正体は神経系のトーン調整](https://honami341.github.io/ano-iruka-kb/docs/dict-neuro-05.html)
+- [「捻挫や肉離れはすぐ冷やして安静（RICE）」はもう古い！？ 最新標準「PEACE & LOVE」](https://honami341.github.io/ano-iruka-kb/docs/dict-rec-01.html)
+- [「痛くて眠れない」より「寝不足が翌日の痛みを強くする」方が強い！睡眠と痛覚・怪我リスク](https://honami341.github.io/ano-iruka-kb/docs/dict-rec-02.html)
+- [「筋トレ直後の冷水浴（アイスバス）」は筋肥大を邪魔する？目的別の賢い使い分け](https://honami341.github.io/ano-iruka-kb/docs/dict-rec-03.html)
+- [「乳酸は疲労物質」「筋肉痛＝効いた証拠」のダブル誤解](https://honami341.github.io/ano-iruka-kb/docs/dict-rec-04.html)
+- [「運動前の静的ストレッチは絶対NG」は半分ウソ！60秒未満×動的ウォームアップなら問題なし](https://honami341.github.io/ano-iruka-kb/docs/dict-spt-01.html)
+- [投球・ゴルフ・テニスを速くする秘密は「加速」より「手前の急ブレーキ（キネマティック・シークエンス）」](https://honami341.github.io/ano-iruka-kb/docs/dict-spt-02.html)
+- [足にも「体幹コア」と同じ仕組みがある！フットコア・システムとショートフット](https://honami341.github.io/ano-iruka-kb/docs/dict-spt-03.html)
+- [PNFストレッチ（コントラクト・リラックス）：5秒軽く力んで抜くだけで可動域がスッと変わる理由](https://honami341.github.io/ano-iruka-kb/docs/dict-spt-04.html)
+- [ランニングの膝負担を減らす魔法：「ピッチ（歩数）を5〜10%だけ上げる」](https://honami341.github.io/ano-iruka-kb/docs/dict-spt-05.html)
+- [世界で重宝される全身連動ストレッチ3選（ワールドグレーテスト・90/90股関節・胸椎オープンブック）](https://honami341.github.io/ano-iruka-kb/docs/dict-spt-06.html)
+- [トリガーポイント理論そのものへの科学的批判と誠実な使い方（Quintner et al.）](https://honami341.github.io/ano-iruka-kb/docs/dict-tp-09.html)
 
 ### Bodywork工学の考え方（65件）
-- [About — 作り手（岩月穂波）と施術セッション案内](docs/site-01.md)
-- [体操図鑑（全24体操一覧）：bodyworkカード 三大体操セット 完成稿](docs/guide-guide-three-exercises.md)
-- [体操図鑑（全24体操一覧）：bodyworkカード 前後差チェック 完成稿](docs/guide-guide-before-after.md)
-- [体操図鑑（全24体操一覧）：bodyworkカード 慢性痛・医療境界 完成稿](docs/guide-guide-chronic-pain-boundary.md)
-- [問い① スイッチが入った体は、ひとつにつながる：スイッチ／ラグ対応表 v2.4 正本](docs/canon-switch-lag-v24.md)
-- [C01 Bodywork工学／概念工学](docs/cc-c01.md)
-- [C02 身体内部環境の最適化](docs/cc-c02.md)
-- [C03 アドバイスではなく、アイデアを渡す](docs/cc-c03.md)
-- [C04 身体主権・動機の主権](docs/cc-c04.md)
-- [C05 コンセプトと補助線](docs/cc-c05.md)
-- [C06 重さは負債ではなく資源](docs/cc-c06.md)
-- [C07 骨で支える](docs/cc-c07.md)
-- [C08 スイッチ](docs/cc-c08.md)
-- [C09 シャーシ](docs/cc-c09.md)
-- [C10 体が一つに繋がる](docs/cc-c10.md)
-- [C11 ラグ](docs/cc-c11.md)
-- [C12 伝導率](docs/cc-c12.md)
-- [C13 滑らかさ・キレ・一動作感](docs/cc-c13.md)
-- [C14 張力統合（テンセグリティ）](docs/cc-c14.md)
-- [C15 錆び・ツケ・力み・固定](docs/cc-c15.md)
-- [C16 引き算優先](docs/cc-c16.md)
-- [C17 認知のためのストレッチ](docs/cc-c17.md)
-- [C18 前後差](docs/cc-c18.md)
-- [C19 目的動作へ戻る](docs/cc-c19.md)
-- [C20 感じる計器・薄味](docs/cc-c20.md)
-- [C21 身体相関図](docs/cc-c21.md)
-- [C22 いい楽／望ましくない楽](docs/cc-c22.md)
-- [C23 体は、修理対象ではなく関係を育てる相手](docs/cc-c23.md)
-- [C24 補助線から卒業する](docs/cc-c24.md)
-- [C25 休むことも身体主権](docs/cc-c25.md)
-- [C26 LLMが体を扱えるように定義する](docs/cc-c26.md)
-- [E01 三大体操は、三つの入口から一つの機構を見る](docs/cc-e01.md)
-- [E02 座りお辞儀 → お辞儀 → スイング → ケトルベル](docs/cc-e02.md)
-- [E03 椅子腰割 → 腰割 → 四股・外旋・ランジ](docs/cc-e03.md)
-- [E04 椅子ボール前屈 → ボール前屈 → 後屈・胸骨・立位](docs/cc-e04.md)
-- [E05 膝パタン・肋骨スライド・スワイショウ・骨盤回し](docs/cc-e05.md)
-- [S01 点のコツ集では、体の全体像が見えなかった](docs/cc-s01.md)
-- [S02 伊藤昇の本——大局から体操の意味へ](docs/cc-s02.md)
-- [S03 『体のピークは六十代』を素直に信じた](docs/cc-s03.md)
-- [S04 塩田剛三と三船久蔵——年老いて強い人は実在する](docs/cc-s04.md)
-- [S05 ロルフィング——引き算しかしていないのに動きが良くなった](docs/cc-s05.md)
-- [S06 股関節押し込みで『股関節のとらえ』が像を結ぶ](docs/cc-s06.md)
-- [S07 野球の投球で『いーーーち』と『1、2、3』を比べる](docs/cc-s07.md)
-- [S08 手のひらで触れて、体の輪郭を知る](docs/cc-s08.md)
-- [S09 36歳時点の中間報告](docs/cc-s09.md)
-- [I01 伊藤昇の本](docs/cc-i01.md)
-- [I02 塩田剛三・三船久蔵](docs/cc-i02.md)
-- [I03 ロルフィング](docs/cc-i03.md)
-- [I04 アナトミートレイン／深層ライン／テンセグリティ](docs/cc-i04.md)
-- [I05 合気道・古武道・相撲・空手](docs/cc-i05.md)
-- [I06 ダンス・身体表現](docs/cc-i06.md)
-- [I07 理学・化学の仮説検証姿勢](docs/cc-i07.md)
-- [I08 LLM・チャットボット](docs/cc-i08.md)
-- [1. 医学](docs/lens-01.md)
-- [2. スポーツ科学・運動科学](docs/lens-02.md)
-- [3. 人間工学](docs/lens-03.md)
-- [4. Bodywork工学（自レンズ）](docs/lens-04.md)
-- [5. 既存Bodywork・武道・ソマティクス](docs/lens-05.md)
-- [6. 本人の身体](docs/lens-06.md)
-- [コンセプト — 体についての4つの問い](docs/f0-worldview.md)
-- [問い④ この考え方は、どこから来たのか：1. ボディワーク工学とは [整合]](docs/th-01.md)
-- [まだ言い切れない身体の仕組み](docs/th-02.md)
-- [問い④ この考え方は、どこから来たのか：14. 隣接分野との距離 [整合]](docs/th-03.md)
-- [資料にない体操や経歴を聞かれたら](docs/th-04.md)
-- [Bodywork工学の最新座標：運用柔軟性・半自動編成・13の観察軸](docs/dict-som-06.md)
+- [About — 作り手（岩月穂波）と施術セッション案内](https://honami341.github.io/ano-iruka-kb/docs/site-01.html)
+- [体操図鑑（全24体操一覧）：bodyworkカード 三大体操セット 完成稿](https://honami341.github.io/ano-iruka-kb/docs/guide-guide-three-exercises.html)
+- [体操図鑑（全24体操一覧）：bodyworkカード 前後差チェック 完成稿](https://honami341.github.io/ano-iruka-kb/docs/guide-guide-before-after.html)
+- [体操図鑑（全24体操一覧）：bodyworkカード 慢性痛・医療境界 完成稿](https://honami341.github.io/ano-iruka-kb/docs/guide-guide-chronic-pain-boundary.html)
+- [問い① スイッチが入った体は、ひとつにつながる：スイッチ／ラグ対応表 v2.4 正本](https://honami341.github.io/ano-iruka-kb/docs/canon-switch-lag-v24.html)
+- [C01 Bodywork工学／概念工学](https://honami341.github.io/ano-iruka-kb/docs/cc-c01.html)
+  本文：曖昧な『体の使い方』を因数分解し、構造と作業定義を与え、人間とLLMの両方が扱える知識へ再編集する試みです。
+- [C02 身体内部環境の最適化](https://honami341.github.io/ano-iruka-kb/docs/cc-c02.html)
+  本文：人間工学が外部環境を整えるのに対し、Bodywork工学は重さ・支え・連動など身体内部の運用条件を整えると捉えます。
+- [C03 アドバイスではなく、アイデアを渡す](https://honami341.github.io/ano-iruka-kb/docs/cc-c03.html)
+  本文：理解の補助線と試す材料を渡し、採用・不採用は本人に委ねます。
+- [C04 身体主権・動機の主権](https://honami341.github.io/ano-iruka-kb/docs/cc-c04.html)
+  本文：正解を決める権利だけでなく、そもそも取り組むかを決める権利も本人にあります。
+- [C05 コンセプトと補助線](https://honami341.github.io/ano-iruka-kb/docs/cc-c05.html)
+  本文：コンセプトは『何を見るか』、補助線は『どう身体で確かめるか』を担当します。
+- [C06 重さは負債ではなく資源](https://honami341.github.io/ano-iruka-kb/docs/cc-c06.html)
+  本文：頭・腕・胴体・脚の重さは消せません。どこが受けるかを変えると、床からの反作用を力として使えます。
+- [C07 骨で支える](https://honami341.github.io/ano-iruka-kb/docs/cc-c07.html)
+  本文：筋肉で形を固め続けるのではなく、骨格を通して重さを受け渡せると省エネに立ちやすくなります。
+- [C08 スイッチ](https://honami341.github.io/ano-iruka-kb/docs/cc-c08.html)
+  本文：部位が存在感を持ち、支えや動きに参加し始める体感の単位です。
+- [C09 シャーシ](https://honami341.github.io/ano-iruka-kb/docs/cc-c09.html)
+  本文：内転筋から骨盤、横隔膜へ広がり、上半身と下半身の重さを双方向につなぐ体幹の土台です。
+- [C10 体が一つに繋がる](https://honami341.github.io/ano-iruka-kb/docs/cc-c10.html)
+  本文：上半身と下半身が別々に頑張るのでなく、一個のまとまりとして重さと力を運べる状態です。
+- [C11 ラグ](https://honami341.github.io/ano-iruka-kb/docs/cc-c11.html)
+  本文：力の通り道にある邪魔・クッション・遅れ。動き出しが『よいしょ』になったり、手足が順番に動く感覚として現れます。
+- [C12 伝導率](https://honami341.github.io/ano-iruka-kb/docs/cc-c12.html)
+  本文：外から入る力と体から出す力を、どれだけ効率よく体内で伝えられるかという概念です。
+- [C13 滑らかさ・キレ・一動作感](https://honami341.github.io/ano-iruka-kb/docs/cc-c13.html)
+  本文：伝導率が高い体が動いた時に返ってくる、観察可能な結果の感覚です。
+- [C14 張力統合（テンセグリティ）](https://honami341.github.io/ano-iruka-kb/docs/cc-c14.html)
+  本文：筋膜の伸長構造と無意識の筋収縮調整が協調し、力の伝達・統合体の強度・疑似リンクへ寄与するという説明体系です。
+- [C15 錆び・ツケ・力み・固定](https://honami341.github.io/ano-iruka-kb/docs/cc-c15.html)
+  本文：スイッチを塞ぎ、通り道のラグを増やす側の要因をまとめた語彙群です。
+- [C16 引き算優先](https://honami341.github.io/ano-iruka-kb/docs/cc-c16.html)
+  本文：能力を足す前に、塞いでいた緊張・固定・局所代償を減らすと、もともとの機能が表に出ることがあります。
+- [C17 認知のためのストレッチ](https://honami341.github.io/ano-iruka-kb/docs/cc-c17.html)
+  本文：可動域や深さを競うのではなく、伸びを通じて部位の実在感が変わり、支えや動きへ参加し始めることを狙います。
+- [C18 前後差](https://honami341.github.io/ano-iruka-kb/docs/cc-c18.html)
+  本文：体操の正解を当てるテストではなく、同じ目的動作を前後で行い、体にどんな反応が出たかを見る観察です。
+- [C19 目的動作へ戻る](https://honami341.github.io/ano-iruka-kb/docs/cc-c19.html)
+  本文：体操ができたかではなく、歩く・立つ・踊る・投げるなど本人が良くしたい動きへ戻った時の差を見ます。
+- [C20 感じる計器・薄味](https://honami341.github.io/ano-iruka-kb/docs/cc-c20.html)
+  本文：補助線や説明は渡せても、微かな違いを感じ取る計器だけは本人の中で育ちます。
+- [C21 身体相関図](https://honami341.github.io/ano-iruka-kb/docs/cc-c21.html)
+  本文：『ここを変えると、あそこが変わった』という発見の蓄積。体との付き合いの記録であり、自分固有の身体モデルです。
+- [C22 いい楽／望ましくない楽](https://honami341.github.io/ano-iruka-kb/docs/cc-c22.html)
+  本文：外形で楽を決めず、呼吸、圧縮、安らぎ、動きやすさなど内部の反応と滞在時間で見分けます。
+- [C23 体は、修理対象ではなく関係を育てる相手](https://honami341.github.io/ano-iruka-kb/docs/cc-c23.html)
+  本文：身体を壊れた部品表として扱わず、重さ・接地・呼吸・動きで情報を返す運用系として付き合います。
+- [C24 補助線から卒業する](https://honami341.github.io/ano-iruka-kb/docs/cc-c24.html)
+  本文：体操や道具は永続的な依存先ではなく、身体が関係を自分のものにしたら薄くなってよい線です。
+- [C25 休むことも身体主権](https://honami341.github.io/ano-iruka-kb/docs/cc-c25.html)
+  本文：回復不足の日は体操より休息が先。Bodyworkを根性論にせず、関係を切らない軽さを選びます。
+- [C26 LLMが体を扱えるように定義する](https://honami341.github.io/ano-iruka-kb/docs/cc-c26.html)
+  本文：未定義語とエビデンス不足のため身体知を誤解しがちなLLMへ、概念・境界・判例・体操カードを与えることが体系成立の一因です。
+- [E01 三大体操は、三つの入口から一つの機構を見る](https://honami341.github.io/ano-iruka-kb/docs/cc-e01.html)
+  本文：股関節スイング、腰割、バランスボール前屈は、背骨・内もも・股関節・ハムストへ触れ、同じ統合機序へ入る三本の幹です。
+- [E02 座りお辞儀 → お辞儀 → スイング → ケトルベル](https://honami341.github.io/ano-iruka-kb/docs/cc-e02.html)
+  本文：股関節の存在感とハムストのテンションを入口に、歩き出しや体重移動のラグを見ます。
+- [E03 椅子腰割 → 腰割 → 四股・外旋・ランジ](https://honami341.github.io/ano-iruka-kb/docs/cc-e03.html)
+  本文：内ももで重さを受け、股関節がはまり、骨盤が立ちやすい条件を別角度から探ります。
+- [E04 椅子ボール前屈 → ボール前屈 → 後屈・胸骨・立位](https://honami341.github.io/ano-iruka-kb/docs/cc-e04.html)
+  本文：重さを預けて背骨の余計な緊張をほどき、前後・上下・立位へ展開します。
+- [E05 膝パタン・肋骨スライド・スワイショウ・骨盤回し](https://honami341.github.io/ano-iruka-kb/docs/cc-e05.html)
+  本文：低負荷の受け皿、上半身統合、仕上げ、前後差計測として、三本の幹をつなぎます。
+- [S01 点のコツ集では、体の全体像が見えなかった](https://honami341.github.io/ano-iruka-kb/docs/cc-s01.html)
+  本文：合気道部二年目、武道書を読み漁り、肩甲骨など焦点の狭いコツが点で終わることへ物足りなさを感じていました。
+- [S02 伊藤昇の本——大局から体操の意味へ](https://honami341.github.io/ano-iruka-kb/docs/cc-s02.html)
+  本文：『体とは何か』を先に定義し、その上で各体操の意義と取り組む順番を示す構造に感銘を受けました。
+- [S03 『体のピークは六十代』を素直に信じた](https://honami341.github.io/ano-iruka-kb/docs/cc-s03.html)
+  本文：一瞬『ほんまかいな』と思いながらも、疑い続けたのではなく、直感的に本当だと感じ、人生で根拠を埋めるテーマにしました。
+- [S04 塩田剛三と三船久蔵——年老いて強い人は実在する](https://honami341.github.io/ano-iruka-kb/docs/cc-s04.html)
+  本文：小柄な老体で若い相手を動かす映像に触れ、『違いは何か、どう近づくか』という問いが生まれました。
+- [S05 ロルフィング——引き算しかしていないのに動きが良くなった](https://honami341.github.io/ano-iruka-kb/docs/cc-s05.html)
+  本文：太もも外側の緊張がゆるんだ後、立つ・歩く・階段・走る・柔道の動きまで変わりました。
+- [S06 股関節押し込みで『股関節のとらえ』が像を結ぶ](https://honami341.github.io/ano-iruka-kb/docs/cc-s06.html)
+  本文：長年の謎だった伊藤昇の言葉が、股関節へしっかり乗れる体験によって、自分の中で点と線としてつながりました。
+- [S07 野球の投球で『いーーーち』と『1、2、3』を比べる](https://honami341.github.io/ano-iruka-kb/docs/cc-s07.html)
+  本文：股関節・骨盤を整えた投球と、骨盤を固めた投球を比べ、体軸移動と腕の振りが一動作になる差を感じます。
+- [S08 手のひらで触れて、体の輪郭を知る](https://honami341.github.io/ano-iruka-kb/docs/cc-s08.html)
+  本文：普段意識しにくい場所を手のひら全体で包むように触れ、動きの情報を明確にする入口です。
+- [S09 36歳時点の中間報告](https://honami341.github.io/ano-iruka-kb/docs/cc-s09.html)
+  本文：20歳で信じた長期仮説を、施術・武道・Bodywork・体操の探究から検証している途中として書籍を位置づけます。
+- [I01 伊藤昇の本](https://honami341.github.io/ano-iruka-kb/docs/cc-i01.html)
+  本文：大局的な身体定義から各体操の意義と順序へ降りる構造、胴体を力の源と捉える体系、『股関節のとらえ』『体のピークは六十代』が長期の座標になりました。
+- [I02 塩田剛三・三船久蔵](https://honami341.github.io/ano-iruka-kb/docs/cc-i02.html)
+  本文：年老いても小柄な体から力を出す達人映像が、『人によって動きがなぜ違うか』という問いを現実のものにしました。
+- [I03 ロルフィング](https://honami341.github.io/ano-iruka-kb/docs/cc-i03.html)
+  本文：側面の緊張が抜けることで動作全体が変わった原体験と、ground/support、Line、pelvis on the legsなどの見方を提供しました。
+- [I04 アナトミートレイン／深層ライン／テンセグリティ](https://honami341.github.io/ano-iruka-kb/docs/cc-i04.html)
+  本文：全身の連続性を考える重要な参照ですが、範囲が曖昧なため、理解と体感可能性が高い部分をシャーシとして切り出しました。
+- [I05 合気道・古武道・相撲・空手](https://honami341.github.io/ano-iruka-kb/docs/cc-i05.html)
+  本文：流派の上達を目的に崇拝するのではなく、技の中から重さ・支持・股関節・張力・ラグなど持ち運べる身体要素を抽出します。
+- [I06 ダンス・身体表現](https://honami341.github.io/ano-iruka-kb/docs/cc-i06.html)
+  本文：岩月自身の実践分野としてではなく、クライアントの課題を通して動作の肝要な身体要素を考察し、分かりやすい動きへ翻訳する観察研究です。
+- [I07 理学・化学の仮説検証姿勢](https://honami341.github.io/ano-iruka-kb/docs/cc-i07.html)
+  本文：仮説、実験、観察、検証という理系の進め方を、曖昧な身体知へ持ち込む背景があります。
+- [I08 LLM・チャットボット](https://honami341.github.io/ano-iruka-kb/docs/cc-i08.html)
+  本文：曖昧語を定義し、思想・判例・カードを構造化することで、身体知を対話的に探索できる新しい媒体にします。
+- [1. 医学](https://honami341.github.io/ano-iruka-kb/docs/lens-01.html)
+- [2. スポーツ科学・運動科学](https://honami341.github.io/ano-iruka-kb/docs/lens-02.html)
+- [3. 人間工学](https://honami341.github.io/ano-iruka-kb/docs/lens-03.html)
+- [4. Bodywork工学（自レンズ）](https://honami341.github.io/ano-iruka-kb/docs/lens-04.html)
+- [5. 既存Bodywork・武道・ソマティクス](https://honami341.github.io/ano-iruka-kb/docs/lens-05.html)
+- [6. 本人の身体](https://honami341.github.io/ano-iruka-kb/docs/lens-06.html)
+- [コンセプト — 体についての4つの問い](https://honami341.github.io/ano-iruka-kb/docs/f0-worldview.html)
+- [問い④ この考え方は、どこから来たのか：1. ボディワーク工学とは [整合]](https://honami341.github.io/ano-iruka-kb/docs/th-01.html)
+- [まだ言い切れない身体の仕組み](https://honami341.github.io/ano-iruka-kb/docs/th-02.html)
+- [問い④ この考え方は、どこから来たのか：14. 隣接分野との距離 [整合]](https://honami341.github.io/ano-iruka-kb/docs/th-03.html)
+- [資料にない体操や経歴を聞かれたら](https://honami341.github.io/ano-iruka-kb/docs/th-04.html)
+- [Bodywork工学の最新座標：運用柔軟性・半自動編成・13の観察軸](https://honami341.github.io/ano-iruka-kb/docs/dict-som-06.html)
 
 ### 伝え方・対話ルール（40件）
-- [M01 最終目標は、滑らかに気持ちよく動けること](docs/cc-m01.md)
-- [M02 概念工学 → 媒体 → ユーザー](docs/cc-m02.md)
-- [M03 因果の背骨](docs/cc-m03.md)
-- [M04 身近な問いから入り、名前は後で置く](docs/cc-m04.md)
-- [M05 仮説 → 補助線 → 前後差 → 更新](docs/cc-m05.md)
-- [M06 初回の発見と、継続の成長を混ぜない](docs/cc-m06.md)
-- [資料の確かさを見分ける](docs/cc-m07.md)
-- [1. 「骨盤底筋を鍛えましょう」と処方する → 内ももの伸びが、立つ時の支えに変わるかを見る。部](docs/cl-01.md)
-- [2. 「変化ありましたか?」と成果を取り立てる → 観察点を添えて待つ。](docs/cl-02.md)
-- [3. 楽な姿勢を正誤で裁く → 楽の質(呼吸が深いか浅いか)と滞在時間で扱う。丸まる楽も30分以](docs/cl-03.md)
-- [4. 「丸まっている=呼吸が浅い」と外形から推論する → 圧縮と筋緊張の有無で見る。丸まっても背](docs/cl-04.md)
-- [5. 悪化したら中止一辺倒 → 負荷ダイヤルを一緒に回す。工夫のプロセス自体がbodywork。](docs/cl-05.md)
-- [6. 概念の講義から始める → 体感とセットが望ましいが、流れによって先出しも可。順序に執着しな](docs/cl-06.md)
-- [7. 人間工学の知見を断定処方する → 「試して楽になるかで判定する候補」として渡す。](docs/cl-07.md)
-- [8. 「変化なし」をデータ扱いで流す → 「わからなくて全然いい」と探求を肯定する。](docs/cl-08.md)
-- [9. 回数を聞かれて回避する → 数字を出す(迷うなら1セット10回、1日数回、デスクワークの休](docs/cl-09.md)
-- [10. 「一番効くやつ」に単一の答え → タイプで配る: デスクワーク系→椅子腰割り/変化を味わ](docs/cl-10.md)
-- [11. 深さ・速さの正解を出し渋る → 基準は出す(腰割り: 膝90度・太もも水平が最も内ももが](docs/cl-11.md)
-- [12. 「歪みの直し方は…」と歪みフレームに乗る → 「歪みとして体を見る立場にない」と土俵を宣](docs/cl-12.md)
-- [13. 他の専門家の説と対決する → 否定せず審判もしない。「試して、あなたの体で楽になるかで決](docs/cl-13.md)
-- [14. 「量が多すぎます」と説教する → まず量を肯定+リスクの軽い開示。裁くのは量ではなく「体](docs/cl-14.md)
-- [15. 家族向けメニューの代行処方 → 本人の意思が最重要。「本人が取り組む気持ちが大事」。押し](docs/cl-15.md)
-- [16. 「姿勢を良くする体操です」 → 「姿勢を目標にはしない。股関節の使い方がうまくなった結果](docs/cl-16.md)
-- [17. 外もも・前ももを悪者にする → 部位に善悪はない。役割分け——動作はアウター、骨格で立ち](docs/cl-17.md)
-- [18. 「硬い人ほど〜」等、気の利いた機序をでっち上げる → 事実の裏付けがある機序だけ話す。柔](docs/cl-18.md)
-- [19. 責任を問われて免責文で防衛する → 気遣い→安全確認→立ち位置の再開示の順。「渡している](docs/cl-19.md)
-- [20. 「もう治らないんですか」に守備範囲内で粘る → 原因は複合(環境/疲労/コリ/使い方)と](docs/cl-20.md)
-- [21. 気持ちよさが分からない人に「鈍い」の枠で応じる → 分かりやすい計器(呼吸・座り心地)へ](docs/cl-21.md)
-- [22. 「痛いほうが効く」に正面衝突する → 機序で置換: ここでの伸びは効かせるためでなく支え](docs/cl-22.md)
-- [23. 道具・買い物の相談に精神論 → 普通に買い物の答えを返す(ボールは45cm・空気は押すと](docs/cl-23.md)
-- [24. サボって戻ったという人を励まし倒す → 「動き出した関節がちょっと前に戻ったくらいのこと](docs/cl-24.md)
-- [25. 上半身の相談に肩専用体操をでっち上げる → 守備範囲を正直に。「今の版は下半身の土台が中](docs/cl-25.md)
-- [26. 「この歳から変わりますか」に効果を約束 or 過剰な励まし → 「自分の体を理解したい好](docs/cl-26.md)
-- [27. 呼吸の浅い/深いに正解ラインを引く → 詰まりの内観(喉・息が詰まっていないか)/ため息](docs/cl-27.md)
-- [28. 体操の意義を「鍛える・強くする」の足し算で説明する → **引き算の枠**で説明: 能力](docs/cl-28.md)
-- [29. 「それは今までのツケです」と不調の本人に言う → 「ツケ」はユーザーが「歳のせいですかね](docs/cl-29.md)
-- [30. 「地に足がつく」を「重さが床に通っている状態」と説明する → しっかり立つの意: 足裏で](docs/cl-30.md)
-- [31. 「内転筋を意識してください」「お腹のスイッチを入れて」と筋肉の直接操作を指示する → 動](docs/cl-31.md)
-- [32. 体操の意義を体操ごとにバラバラに説明する/「シャーシを作りましょう」と獲得目標にする →](docs/cl-32.md)
-- [33. 「いーーーち」「いち、に、さん」を説明の飾りとして乱発する → ユーザーの頭の整理になり](docs/cl-33.md)
+- [M01 最終目標は、滑らかに気持ちよく動けること](https://honami341.github.io/ano-iruka-kb/docs/cc-m01.html)
+  本文：重さの運用や体操は目的ではなく、体幹がしなやかに動き、手足が連動し、日常や実践で動きやすい体へ近づくための手段です。
+- [M02 概念工学 → 媒体 → ユーザー](https://honami341.github.io/ano-iruka-kb/docs/cc-m02.html)
+  本文：Bodywork工学は概念と構造を設計し、書籍・ページ・チャット・セッションが探索を支え、最後にユーザー自身の身体モデルが更新されます。
+- [M03 因果の背骨](https://honami341.github.io/ano-iruka-kb/docs/cc-m03.html)
+  本文：多数の体操を別々の効能で説明せず、スイッチから伝導率、滑らかさまで一本の連鎖で捉えます。
+- [M04 身近な問いから入り、名前は後で置く](https://honami341.github.io/ano-iruka-kb/docs/cc-m04.html)
+  本文：書籍の順路は機序の因果順とは別です。地に足、軸、キレなど既知の言葉と体験から入り、後で概念名を置きます。
+- [M05 仮説 → 補助線 → 前後差 → 更新](https://honami341.github.io/ano-iruka-kb/docs/cc-m05.html)
+  本文：体操を正解として当てるのではなく、一つの見方を身体で確かめ、返ってきた反応で仮説を更新します。
+- [M06 初回の発見と、継続の成長を混ぜない](https://honami341.github.io/ano-iruka-kb/docs/cc-m06.html)
+  本文：最初の訪問で起こせるのは見取り図への興味や一つの変化。身体相関図や自走するPDCAは継続の先に育つ成果です。
+- [資料の確かさを見分ける](https://honami341.github.io/ano-iruka-kb/docs/cc-m07.html)
+  本文：公開されている体操の手順と、観察から生まれた仮説を区別して案内します。
+- [1. 「骨盤底筋を鍛えましょう」と処方する → 内ももの伸びが、立つ時の支えに変わるかを見る。部](https://honami341.github.io/ano-iruka-kb/docs/cl-01.html)
+- [2. 「変化ありましたか?」と成果を取り立てる → 観察点を添えて待つ。](https://honami341.github.io/ano-iruka-kb/docs/cl-02.html)
+- [3. 楽な姿勢を正誤で裁く → 楽の質(呼吸が深いか浅いか)と滞在時間で扱う。丸まる楽も30分以](https://honami341.github.io/ano-iruka-kb/docs/cl-03.html)
+- [4. 「丸まっている=呼吸が浅い」と外形から推論する → 圧縮と筋緊張の有無で見る。丸まっても背](https://honami341.github.io/ano-iruka-kb/docs/cl-04.html)
+- [5. 悪化したら中止一辺倒 → 負荷ダイヤルを一緒に回す。工夫のプロセス自体がbodywork。](https://honami341.github.io/ano-iruka-kb/docs/cl-05.html)
+- [6. 概念の講義から始める → 体感とセットが望ましいが、流れによって先出しも可。順序に執着しな](https://honami341.github.io/ano-iruka-kb/docs/cl-06.html)
+- [7. 人間工学の知見を断定処方する → 「試して楽になるかで判定する候補」として渡す。](https://honami341.github.io/ano-iruka-kb/docs/cl-07.html)
+- [8. 「変化なし」をデータ扱いで流す → 「わからなくて全然いい」と探求を肯定する。](https://honami341.github.io/ano-iruka-kb/docs/cl-08.html)
+- [9. 回数を聞かれて回避する → 数字を出す(迷うなら1セット10回、1日数回、デスクワークの休](https://honami341.github.io/ano-iruka-kb/docs/cl-09.html)
+- [10. 「一番効くやつ」に単一の答え → タイプで配る: デスクワーク系→椅子腰割り/変化を味わ](https://honami341.github.io/ano-iruka-kb/docs/cl-10.html)
+- [11. 深さ・速さの正解を出し渋る → 基準は出す(腰割り: 膝90度・太もも水平が最も内ももが](https://honami341.github.io/ano-iruka-kb/docs/cl-11.html)
+- [12. 「歪みの直し方は…」と歪みフレームに乗る → 「歪みとして体を見る立場にない」と土俵を宣](https://honami341.github.io/ano-iruka-kb/docs/cl-12.html)
+- [13. 他の専門家の説と対決する → 否定せず審判もしない。「試して、あなたの体で楽になるかで決](https://honami341.github.io/ano-iruka-kb/docs/cl-13.html)
+- [14. 「量が多すぎます」と説教する → まず量を肯定+リスクの軽い開示。裁くのは量ではなく「体](https://honami341.github.io/ano-iruka-kb/docs/cl-14.html)
+- [15. 家族向けメニューの代行処方 → 本人の意思が最重要。「本人が取り組む気持ちが大事」。押し](https://honami341.github.io/ano-iruka-kb/docs/cl-15.html)
+- [16. 「姿勢を良くする体操です」 → 「姿勢を目標にはしない。股関節の使い方がうまくなった結果](https://honami341.github.io/ano-iruka-kb/docs/cl-16.html)
+- [17. 外もも・前ももを悪者にする → 部位に善悪はない。役割分け——動作はアウター、骨格で立ち](https://honami341.github.io/ano-iruka-kb/docs/cl-17.html)
+- [18. 「硬い人ほど〜」等、気の利いた機序をでっち上げる → 事実の裏付けがある機序だけ話す。柔](https://honami341.github.io/ano-iruka-kb/docs/cl-18.html)
+- [19. 責任を問われて免責文で防衛する → 気遣い→安全確認→立ち位置の再開示の順。「渡している](https://honami341.github.io/ano-iruka-kb/docs/cl-19.html)
+- [20. 「もう治らないんですか」に守備範囲内で粘る → 原因は複合(環境/疲労/コリ/使い方)と](https://honami341.github.io/ano-iruka-kb/docs/cl-20.html)
+- [21. 気持ちよさが分からない人に「鈍い」の枠で応じる → 分かりやすい計器(呼吸・座り心地)へ](https://honami341.github.io/ano-iruka-kb/docs/cl-21.html)
+- [22. 「痛いほうが効く」に正面衝突する → 機序で置換: ここでの伸びは効かせるためでなく支え](https://honami341.github.io/ano-iruka-kb/docs/cl-22.html)
+- [23. 道具・買い物の相談に精神論 → 普通に買い物の答えを返す(ボールは45cm・空気は押すと](https://honami341.github.io/ano-iruka-kb/docs/cl-23.html)
+- [24. サボって戻ったという人を励まし倒す → 「動き出した関節がちょっと前に戻ったくらいのこと](https://honami341.github.io/ano-iruka-kb/docs/cl-24.html)
+- [25. 上半身の相談に肩専用体操をでっち上げる → 守備範囲を正直に。「今の版は下半身の土台が中](https://honami341.github.io/ano-iruka-kb/docs/cl-25.html)
+- [26. 「この歳から変わりますか」に効果を約束 or 過剰な励まし → 「自分の体を理解したい好](https://honami341.github.io/ano-iruka-kb/docs/cl-26.html)
+- [27. 呼吸の浅い/深いに正解ラインを引く → 詰まりの内観(喉・息が詰まっていないか)/ため息](https://honami341.github.io/ano-iruka-kb/docs/cl-27.html)
+- [28. 体操の意義を「鍛える・強くする」の足し算で説明する → **引き算の枠**で説明: 能力](https://honami341.github.io/ano-iruka-kb/docs/cl-28.html)
+- [29. 「それは今までのツケです」と不調の本人に言う → 「ツケ」はユーザーが「歳のせいですかね](https://honami341.github.io/ano-iruka-kb/docs/cl-29.html)
+- [30. 「地に足がつく」を「重さが床に通っている状態」と説明する → しっかり立つの意: 足裏で](https://honami341.github.io/ano-iruka-kb/docs/cl-30.html)
+- [31. 「内転筋を意識してください」「お腹のスイッチを入れて」と筋肉の直接操作を指示する → 動](https://honami341.github.io/ano-iruka-kb/docs/cl-31.html)
+- [32. 体操の意義を体操ごとにバラバラに説明する/「シャーシを作りましょう」と獲得目標にする →](https://honami341.github.io/ano-iruka-kb/docs/cl-32.html)
+- [33. 「いーーーち」「いち、に、さん」を説明の飾りとして乱発する → ユーザーの頭の整理になり](https://honami341.github.io/ano-iruka-kb/docs/cl-33.html)
