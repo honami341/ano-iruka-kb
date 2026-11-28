@@ -21,27 +21,44 @@
 
 ### 体操（24件）
 - [股関節座りお辞儀](https://honami341.github.io/ano-iruka-kb/docs/ex-chair-hip-bow.txt)
+  避ける場面：座位前屈で腰痛が出る／股関節・鼠径部に痛みがある
 - [股関節おじぎ](https://honami341.github.io/ano-iruka-kb/docs/ex-hip-bow.txt)
+  避ける場面：股関節・腰に痛みが出ている／前屈姿勢で強い不安がある
 - [股関節スイング](https://honami341.github.io/ano-iruka-kb/docs/ex-hip-swing.txt)
+  避ける場面：腰や膝に嫌な痛みが出る。／ただし、腰や膝に嫌な痛みが出る場合は、重さ、回数、動きの大きさを下げる。
 - [ケトルベル股関節スイング](https://honami341.github.io/ano-iruka-kb/docs/ex-kettlebell-swing.txt)
+  避ける場面：股関節スイング自体がまだ不安定／腰、膝、肩、手首に痛みや不安がある／反動で強く振り回しそう
 - [[股関節スイング系] 脚ブランコ](https://honami341.github.io/ano-iruka-kb/docs/ex-leg-swing.txt)
 - [股関節ランジ](https://honami341.github.io/ano-iruka-kb/docs/ex-hip-lunge.txt)
+  避ける場面：膝・股関節・腰に痛みが出ている／片側荷重に強い不安がある
 - [[股関節スイング系] 椅子ランジ](https://honami341.github.io/ano-iruka-kb/docs/ex-chair-lunge.txt)
+  避ける場面：股関節や膝に嫌な痛みが出る時は行いません。
 - [椅子腰割り](https://honami341.github.io/ano-iruka-kb/docs/ex-chair-koshiwari.txt)
+  避ける場面：股関節・膝・腰に痛みが出ている／開脚姿勢で不安が強い／内ももの伸びを強く取りにいきそうな人(ストレッチ競争化の兆候)
 - [腰割り](https://honami341.github.io/ano-iruka-kb/docs/ex-koshiwari.txt)
 - [内旋外旋腰割り](https://honami341.github.io/ano-iruka-kb/docs/ex-internal-external-koshiwari.txt)
+  避ける場面：膝を捻らない。 動きはつま先発で股関節・骨盤へ伝えるが、膝関節そのものを力で捻るのではない。捻り戻し（外旋）は股関節から起こし、膝はその流れ…／内旋はその日の、気持ちよくスムーズに動ける範囲の端まで。無理に可動域を広げず、自然に動きが止まる場所で待つ。／膝・股関節・腰に不安がある人は無理をしない。
 - [四股](https://honami341.github.io/ano-iruka-kb/docs/ex-shiko.txt)
+  避ける場面：腰に緊張が走るようなら、軽く済ませるかやめる。／「腰が固まる」姿勢は、腰割りの時も四股の時もどのポジションでも避ける。／膝・股関節・腰に不安がある人は、腰割りで腰を落とす深さや、片膝・片股関節に加重する範囲を工夫する。
 - [[腰割り系] 片側椅子腰割り](https://honami341.github.io/ano-iruka-kb/docs/ex-one-side-chair-koshiwari.txt)
+  避ける場面：股関節や膝に嫌な痛みが出る時は行いません。
 - [椅子バランスボール前屈](https://honami341.github.io/ano-iruka-kb/docs/ex-chair-ball-fold.txt)
+  避ける場面：座位前屈で腰痛が出る／頭を下げると気分が悪くなる／ボールが不安定で怖い
 - [バランスボール前屈](https://honami341.github.io/ano-iruka-kb/docs/ex-balance-ball-fold.txt)
 - [バランスボール後屈](https://honami341.github.io/ano-iruka-kb/docs/ex-balance-ball-backbend.txt)
+  避ける場面：めまい、強い首痛、しびれがある／首に緊張・不安がある（→避けるか首サポート位置で）／腰を強く反りたがる
 - [胸骨バンザイ](https://honami341.github.io/ano-iruka-kb/docs/ex-sternum-banzai.txt)
+  避ける場面：首の痛み、しびれ、めまいがある／顎を上げて首だけ反りそう／腰を反らせて頑張りそう
 - [立位ぶら下げ前屈](https://honami341.github.io/ano-iruka-kb/docs/ex-standing-hanging-fold.txt)
+  避ける場面：前屈で腰痛やしびれが出る／ハムストリングスを強く伸ばしたがる／頭を下げると不快になる
 - [[バランスボール・背骨系] 椅子ぶら下げ前屈](https://honami341.github.io/ano-iruka-kb/docs/ex-chair-hanging-fold.txt)
 - [骨盤回し](https://honami341.github.io/ano-iruka-kb/docs/ex-pelvic-circles.txt)
 - [肋骨スライド](https://honami341.github.io/ano-iruka-kb/docs/ex-rib-shake.txt)
+  避ける場面：側屈で腰や脇腹に痛みが出る／立位でふらつきが強い（座位や支持ありに切り替え）
 - [スワイショウ](https://honami341.github.io/ano-iruka-kb/docs/ex-swaisho.txt)
+  避ける場面：回旋で腰や膝に痛みが出る／立位でふらつきが強い
 - [寝たまま膝パタン](https://honami341.github.io/ano-iruka-kb/docs/ex-knee-patan.txt)
+  避ける場面：膝を倒すと腰や股関節に痛みが出る／しびれがある／強いストレッチとして倒し切りそうな人
 - [合掌歩き](https://honami341.github.io/ano-iruka-kb/docs/ex-gassho-walk.txt)
 - [ペットボトル横ステップ](https://honami341.github.io/ano-iruka-kb/docs/ex-bottle-side-step.txt)
 
